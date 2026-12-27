@@ -1,5 +1,16 @@
+# senzawa27-performance
+
+Custom performance kernel for **sapphiren** (Redmi Note 13 4G NFC) — Zepharo R10 base with **BakaSU + SuSFS v2.4.0**.
+
+- 📦 **Latest release:** [senzawa27-performance R10 — sapphiren](https://github.com/senzawa27/kernel_msm-5.15/releases/tag/senzawa27-performance-r10-20261227)
+- ✅ Phone-tested: booted on sapphiren running Android 17; BakaSU 35353 / UAPI 7 and SuSFS v2.4.0 shown in the manager.
+- ⚠️ Flash at your own risk — back up your stock boot images and keep a fastboot/recovery rescue ready. See the release notes for flashing instructions and warnings.
+
+---
+
 # 🚀 Android Kernel Builder
 ## ⚠️ Important Notice
+
 
 This workflow is configured for specific devices. **You must modify the settings for your device** or it may not work properly.
 
@@ -36,7 +47,7 @@ Get build results sent to Telegram:
 ## 🤝 Credits
 
 - **@PhamtomK12** – Original builder
-- **@ssocozy** – Contributor  
+- **@ssocozy** – Contributor
 - **@NVG-064** – Contributor
 - **@ShirkNeko** – SUSFS integration
 - **@thewildjames** – Wild-KSU
