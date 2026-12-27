@@ -1,3 +1,8 @@
+<p align="center">
+    <img src="assets/banner.webp" alt="senzawa27-performance banner" />
+</p>
+
+
 # senzawa27-performance
 
 **Built & maintained by senzawa27**
