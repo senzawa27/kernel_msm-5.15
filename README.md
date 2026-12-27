@@ -7,6 +7,9 @@
 
 **Built & maintained by senzawa27**
 
+> **The next generation of Zepharo, more cool, more fast, upstreamed.**
+> Built by **senzawa27** on the proven Zepharo R10 base, BakaSU/SuSFS upstreamed, phone-tested on sapphiren. No benchmark-proven gain over R10 is claimed.
+
 Custom performance kernel for **sapphiren** (Redmi Note 13 4G NFC), based on Zepharo R10 with **BakaSU + SuSFS v2.4.0**.
 
 - 📦 **Latest release:** [senzawa27-performance R10 — sapphiren](https://github.com/senzawa27/kernel_msm-5.15/releases/tag/senzawa27-performance-r10-20261227)
