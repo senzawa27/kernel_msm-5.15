@@ -28,6 +28,7 @@ This custom kernel for Redmi Note 13 4G NFC (**sapphiren**) targets the unified 
 - Zepharo R10 base 5.15.216
 - `unified_defconfig`, HZ 300 (300Hz), O3, full LTO, clang r614150 (23.0.1)
 - BakaSU built-in (KernelSU-family root) with SuSFS v2.4.0 in the KSU variant
+- Baseband-Guard (BBG) LSM built-in — protects modem/persist partitions from root-shell writes
 - AnyKernel3 boot-only flashable ZIP — only the boot partition is touched
 - Volume Down = KSU variant, Volume Up = non-KSU variant
 - schedhorizon governor and Kprofiles
